@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portal de apuntes y ejercicios del módulo MF0233_2: Ofimática, perteneciente al certificado ADGD0208."
+    />
+    <title>MF0950_2 · Aula de Ofimática</title>
+    <!--Material Symbols Rounded-->
+    <link rel="stylesheet" href="css/estilos.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+      rel="stylesheet"
+    />
+    <script src="js/recursos.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+    <!--
+=================
+INICIO DEL HEADER
+=================    
+-->
+    <header class="cabecera">
+      <div class="contenedor cabecera__interior">
+        <a class="marca" href="#inicio" aria-label="Ir al inicio">
+          <span class="marca__icono" aria-hidden="true">OF</span>
+          <span>
+            <strong>IFCD0110</strong>
+            <small>Confección y Publicación de páginas web.</small>
+          </span>
+        </a>
+
+        <button
+          class="boton-icono menu-movil"
+          id="botonMenu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navegacion"
+          aria-label="Abrir menú"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav
+          class="navegacion"
+          id="navegacion"
+          aria-label="Navegación principal"
+        >
+          <a href="#inicio">Inicio</a>
+          <a href="#unidades">Módulos Formativos</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#ayuda">Ayuda</a>
+        </nav>
+
+        <button
+          class="boton-icono tema"
+          id="botonTema"
+          type="button"
+          aria-label="Cambiar tema"
+          title="Cambiar tema"
+        >
+          <span id="iconoTema" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+    <!--
+==============
+FIN DEL HEADER
+==============    
+-->
+    <!--
+            <p class="etiqueta">
+              IFCD0110 · Confección y Publicación de Páginas web.
+            </p>
+            -->
+    <main id="contenido">
+      <section class="hero" id="inicio">
+        <div class="contenedor hero__rejilla">
+          <!--
+
+          -->
+          <div class="hero__contenido"></div>
+          <!--
+===============
+Panel de aviso 
+===============
+-->
+          <aside class="panel-aviso" aria-labelledby="tituloAviso">
+            <span class="panel-aviso__icono" aria-hidden="true">i</span>
+            <div>
+              <p class="panel-aviso__fecha" id="fechaActualizacion">
+                Materiales del curso
+              </p>
+              <h2 id="tituloAviso">Antes de comenzar</h2>
+              <p>
+                Descarga los archivos en tu equipo, crea una carpeta para cada
+                unidad formativa y conserva siempre una copia de los ejercicios
+                realizados.
+              </p>
+              <p>
+                Las entregas se realizarán en la siguiente carpeta
+                <a
+                  href="https://drive.google.com/drive/folders/1s3_ZbCSr9T6Ttv1gEc6lJ_maC_hnaFwF?usp=sharing"
+                  target="_blank"
+                  >Carpeta compartida</a
+                >
+              </p>
+              <a href="#ayuda">Ver recomendaciones de entrega</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="seccion" id="unidades">
+        <div class="contenedor">
+          <div class="encabezado-seccion">
+            <div>
+              <p class="etiqueta">Itinerario formativo</p>
+              <h2>Módulos Formativos</h2>
+            </div>
+            <p>Accede directamente a las unidades formativas de cada módulo.</p>
+          </div>
+          <!--
+          ======================================================
+          Rejilla Uf = Apartado tarjetas de Unidades Formativas
+          ======================================================
+          -->
+          <div class="rejilla-uf"></div>
+        </div>
+      </section>
+      <!--
+      ====================================
+        Apartado de Apuntes y Ejercicios
+      ====================================
+      -->
+      <section class="seccion seccion--clara" id="recursos">
+        <div class="contenedor">
+          <span class="etiqueta">Biblioteca del aula</span>
+          <div class="encabezado-seccion encabezado-seccion--recursos">
+            <!--Se ha añadido un nuevo div para desplegar el titulo de cada modulo-->
+            <div class="modulo"></div>
+            <!--<p>Utiliza el buscador o filtra los materiales por tipo.</p>-->
+          </div>
+
+          <div class="herramientas" role="search">
+            <label class="buscador" for="busqueda">
+              <span aria-hidden="true">⌕</span>
+              <input
+                id="busqueda"
+                type="search"
+                placeholder="Buscar por título, unidad o contenido…"
+                autocomplete="off"
+              />
+            </label>
+            <div class="filtros" aria-label="Filtrar recursos">
+              <button class="filtro activo" type="button" data-filtro="todos">
+                Todos
+              </button>
+              <button class="filtro" type="button" data-filtro="apuntes">
+                Apuntes
+              </button>
+              <button class="filtro" type="button" data-filtro="ejercicios">
+                Ejercicios
+              </button>
+            </div>
+          </div>
+
+          <p
+            class="resultado-busqueda"
+            id="resultadoBusqueda"
+            aria-live="polite"
+          ></p>
+          <!--
+          ===========================
+          Generador de los materiales
+          ===========================
+          -->
+          <div id="listadoRecursos">
+            
+          </div>
+
+          <div class="sin-resultados" id="sinResultados" hidden>
+            <span aria-hidden="true">⌕</span>
+            <h3>No se han encontrado materiales</h3>
+            <p>Prueba con otro término o selecciona el filtro «Todos».</p>
+          </div>
+        </div>
+      </section>
+      <!--
+      ===================================
+      Apartado de 'Recomendaciones'
+      ===================================
+      -->
+      <section class="seccion" id="ayuda">
+        <div class="contenedor ayuda">
+          <div>
+            <p class="etiqueta">Organización del trabajo</p>
+            <h2>Recomendaciones para el alumnado</h2>
+            <p class="ayuda__introduccion">
+              Sigue estas indicaciones para mantener ordenados los archivos y
+              facilitar la revisión de las actividades.
+            </p>
+          </div>
+
+          <ol class="pasos">
+            <li>
+              <span>1</span>
+              <div>
+                <strong>Descarga el material</strong>
+                <p>
+                  Guarda los apuntes y ejercicios de cada unidad formativa en
+                  carpetas separadas.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>2</span>
+              <div>
+                <strong>Trabaja sobre una copia</strong>
+                <p>
+                  No modifiques el archivo original. Añade tu nombre al
+                  documento de trabajo.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>3</span>
+              <div>
+                <strong>Revisa antes de entregar</strong>
+                <p>
+                  Comprueba el formato, el nombre del archivo y que se abre
+                  correctamente.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>4</span>
+              <div>
+                <strong>Entregas:</strong>
+                <p>
+                  Las entregas se realizarán en la siguiente carpeta
+                  <a
+                    href="https://drive.google.com/drive/folders/1s3_ZbCSr9T6Ttv1gEc6lJ_maC_hnaFwF?usp=sharing"
+                    target="_blank"
+                    >Carpeta compartida</a
+                  >
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="nota-tecnica">
+            <strong>Para el formador</strong>
+            <p>
+              Los enlaces de descarga se gestionan desde el archivo
+              <code>js/recursos.js</code>. Todos los documentos se guardan
+              dentro de la carpeta <code>rhh</code>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie__interior">
+        <div>
+          <strong>MF0233_2 · Aula de Ofimática</strong>
+          <p>Material de apoyo para el certificado ADGD0208.</p>
+        </div>
+        <div class="pie__acciones">
+          <button class="enlace-boton" id="botonImprimir" type="button">
+            Imprimir página
+          </button>
+          <a href="#inicio">Volver arriba ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
