@@ -1,0 +1,5 @@
+MF0233_2 · UF0321
+ACTIVIDAD INICIAL DE EJEMPLO
+
+Este archivo sirve únicamente como demostración del enlace de descarga.
+Sustitúyelo por el ejercicio real de la unidad o añade nuevos materiales en js/recursos.js.

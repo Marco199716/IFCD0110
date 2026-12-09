@@ -1,0 +1,22 @@
+GUÍA DE USO DEL PORTAL MF0233_2
+================================
+
+ESTRUCTURA
+- index.html: página principal.
+- css/estilos.css: diseño visual.
+- js/recursos.js: listado editable de apuntes y ejercicios.
+- js/app.js: buscador, filtros, menú y tema oscuro.
+- rhh/: carpeta obligatoria de todos los archivos descargables.
+
+CÓMO AÑADIR UN MATERIAL
+1. Copia el documento dentro de la carpeta rhh y de la unidad correspondiente.
+2. Abre js/recursos.js con un editor de texto.
+3. Duplica uno de los objetos del listado RECURSOS.
+4. Cambia el código de UF, título, descripción, ruta y formato.
+5. Guarda el archivo y recarga index.html.
+
+EJEMPLO DE RUTA
+rhh/uf0320/apuntes/tema_1_procesador_textos.pdf
+
+RECOMENDACIÓN
+No utilices espacios, tildes ni eñes en los nombres de los archivos descargables.

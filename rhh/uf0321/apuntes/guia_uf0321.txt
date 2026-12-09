@@ -1,0 +1,5 @@
+MF0233_2 · UF0321
+GUÍA DE APUNTES DE EJEMPLO
+
+Este archivo sirve únicamente como demostración del enlace de descarga.
+Sustitúyelo por los apuntes reales de la unidad o añade nuevos materiales en js/recursos.js.
